@@ -1,14 +1,13 @@
-# Catálogo de Livros em Java — Coleções e Exceções
+# Relatórios de Catálogo com Streams e Lambda em Java
 
-Projeto desenvolvido para a **Atividade Prática 1 — Manipulação Avançada de Coleções e Tratamento de Erros**.
+Projeto da **Atividade Prática 2 — Streams e Lambda para Relatórios de Dados**.
 
-## Estruturas e Recursos Implementados
+## Recursos Implementados
 
-- `Set<String>` (`HashSet`) para validar e impedir ISBN duplicado antes da inserção.
-- `Map<String, Livro>` (`HashMap`) para acesso rápido por ISBN.
-- `List<Livro>` (`ArrayList`) para manter a coleção de livros e serialização.
-- Exceções personalizadas `LivroJaExisteException` e `LivroNaoEncontradoException`.
-- Persistência em arquivo binário com `ObjectOutputStream` e `ObjectInputStream`, tratando `FileNotFoundException` e `IOException`.
+- Estatísticas com `Stream`: total de livros, média de preços, soma com `reduce` e livros mais/menos caros.
+- Filtros e ordenação com expressões lambda (`filter`, `sorted`, `Comparator`).
+- Agrupamento e sumarização por categoria com `Collectors.groupingBy`, `counting` e `reducing`.
+- Geração de relatório formatado e exportação em UTF-8 para arquivo `.txt`.
 
 ## Como Compilar e Executar
 
